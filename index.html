@@ -77,6 +77,12 @@
         <!-- SECTION 4: GALLERY -->
         <section class="gallery-section reveal" id="gallery">
             <h2 class="section-title">Gallery</h2>
+            <!-- Swipe / Navigation Indicator -->
+            <div class="gallery-swipe-indicator">
+                <span class="indicator-arrow left-arrow">←</span>
+                <span class="indicator-text">Explore More</span>
+                <span class="indicator-arrow right-arrow">→</span>
+            </div>
             <div class="gallery-grid">
                 <div class="gallery-item gallery-item-1 reveal-image">
                     <img src="assets/hair_coloring.png" alt="Stylist carefully applying color product to client hair using styling brush">
@@ -108,70 +114,85 @@
             </div>
         </section>
 
-        <!-- PREMIUM SCROLL-DRIVEN SHOWCASE SECTION -->
-        <section class="showcase-scroll-wrapper" id="showcase">
-            <div class="showcase-sticky-container">
-                <div class="showcase-split-left">
-                    <div class="showcase-progress">
-                        <div class="showcase-progress-bar"></div>
-                    </div>
-                    <div class="showcase-text-container">
-                        <!-- Stage 1 -->
-                        <div class="showcase-text-card active" id="showcase-text-1">
-                            <span class="showcase-category">Craftsmanship 01</span>
-                            <h3 class="showcase-title">Modern Haircut</h3>
-                            <p class="showcase-desc">Tailored cuts crafted to define character and complement facial structures, finished with premium organic styling products.</p>
-                        </div>
-                        <!-- Stage 2 -->
-                        <div class="showcase-text-card" id="showcase-text-2">
-                            <span class="showcase-category">Craftsmanship 02</span>
-                            <h3 class="showcase-title">Precision Beard Grooming</h3>
-                            <p class="showcase-desc">Razor sharp line-ups, trimming control, and hot steam towel treatments to define contours and moisturize skin.</p>
-                        </div>
-                        <!-- Stage 3 -->
-                        <div class="showcase-text-card" id="showcase-text-3">
-                            <span class="showcase-category">Craftsmanship 03</span>
-                            <h3 class="showcase-title">Hair Coloring</h3>
-                            <p class="showcase-desc">Professional gray coverage and gradient tint application using nourishing organic hair color extracts.</p>
-                        </div>
-                        <!-- Stage 4 -->
-                        <div class="showcase-text-card" id="showcase-text-4">
-                            <span class="showcase-category">Craftsmanship 04</span>
-                            <h3 class="showcase-title">Hair Spa & Treatment</h3>
-                            <p class="showcase-desc">Deep scalp massage conditioning treatments designed to restore hydration, shine, and hair follicle strength.</p>
-                        </div>
-                        <!-- Stage 5 -->
-                        <div class="showcase-text-card" id="showcase-text-5">
-                            <span class="showcase-category">Craftsmanship 05</span>
-                            <h3 class="showcase-title">Wedding Grooming</h3>
-                            <p class="showcase-desc">Bespoke luxury packages for groom preparation, matching styling details to wedding event requirements.</p>
-                        </div>
-                        <!-- Stage 6 -->
-                        <div class="showcase-text-card" id="showcase-text-6">
-                            <span class="showcase-category">Craftsmanship 06</span>
-                            <h3 class="showcase-title">Premium Styling Finish</h3>
-                            <p class="showcase-desc">Elite hair setting, texturing, volume finish, and master stylist consultation before you walk out.</p>
-                        </div>
-                    </div>
+        <!-- SECTION 5: SHOWCASE GALLERY -->
+        <section class="showcase-section reveal" id="showcase">
+            <div class="ambient-glow glow-3"></div>
+            <h2 class="section-title">Our Craftsmanship</h2>
+            
+            <div class="showcase-slider-wrapper">
+                <!-- Swipe / Navigation Indicator -->
+                <div class="slider-swipe-indicator">
+                    <span class="indicator-arrow left-arrow">←</span>
+                    <span class="indicator-text">Explore Our Craft</span>
+                    <span class="indicator-arrow right-arrow">→</span>
                 </div>
-                <div class="showcase-split-right">
-                    <div class="showcase-img-card active" id="showcase-img-1">
-                        <img src="assets/gallery_jd_3.jpg" alt="Modern Haircut styling results">
+                
+                <div class="showcase-slider">
+                    <!-- Slide 1 -->
+                    <div class="showcase-slide">
+                        <div class="showcase-img-wrapper">
+                            <img src="assets/gallery_jd_3.jpg" alt="Modern Haircut styling results">
+                        </div>
+                        <div class="showcase-content">
+                            <span class="showcase-category">Craftsmanship 01</span>
+                            <h3 class="showcase-slide-title">Modern Haircut</h3>
+                            <p class="showcase-slide-desc">Tailored cuts crafted to define character and complement facial structures, finished with premium organic styling products.</p>
+                        </div>
                     </div>
-                    <div class="showcase-img-card" id="showcase-img-2">
-                        <img src="assets/gallery_jd_4.jpg" alt="Precision Beard Grooming close-up details">
+                    <!-- Slide 2 -->
+                    <div class="showcase-slide">
+                        <div class="showcase-img-wrapper">
+                            <img src="assets/gallery_jd_4.jpg" alt="Precision Beard Grooming close-up details">
+                        </div>
+                        <div class="showcase-content">
+                            <span class="showcase-category">Craftsmanship 02</span>
+                            <h3 class="showcase-slide-title">Precision Beard Grooming</h3>
+                            <p class="showcase-slide-desc">Razor sharp line-ups, trimming control, and hot steam towel treatments to define contours and moisturize skin.</p>
+                        </div>
                     </div>
-                    <div class="showcase-img-card" id="showcase-img-3">
-                        <img src="assets/hair_coloring.png" alt="Hair Coloring brush treatment application">
+                    <!-- Slide 3 -->
+                    <div class="showcase-slide">
+                        <div class="showcase-img-wrapper">
+                            <img src="assets/hair_coloring.png" alt="Hair Coloring brush treatment application">
+                        </div>
+                        <div class="showcase-content">
+                            <span class="showcase-category">Craftsmanship 03</span>
+                            <h3 class="showcase-slide-title">Hair Coloring</h3>
+                            <p class="showcase-slide-desc">Professional gray coverage and gradient tint application using nourishing organic hair color extracts.</p>
+                        </div>
                     </div>
-                    <div class="showcase-img-card" id="showcase-img-4">
-                        <img src="assets/gallery_jd_5.jpg" alt="Hair Spa washing treatment chairs">
+                    <!-- Slide 4 -->
+                    <div class="showcase-slide">
+                        <div class="showcase-img-wrapper">
+                            <img src="assets/gallery_jd_5.jpg" alt="Hair Spa washing treatment chairs">
+                        </div>
+                        <div class="showcase-content">
+                            <span class="showcase-category">Craftsmanship 04</span>
+                            <h3 class="showcase-slide-title">Hair Spa & Treatment</h3>
+                            <p class="showcase-slide-desc">Deep scalp massage conditioning treatments designed to restore hydration, shine, and hair follicle strength.</p>
+                        </div>
                     </div>
-                    <div class="showcase-img-card" id="showcase-img-5">
-                        <img src="assets/barber_craft.png" alt="Wedding Grooming styling details">
+                    <!-- Slide 5 -->
+                    <div class="showcase-slide">
+                        <div class="showcase-img-wrapper">
+                            <img src="assets/barber_craft.png" alt="Wedding Grooming styling details">
+                        </div>
+                        <div class="showcase-content">
+                            <span class="showcase-category">Craftsmanship 05</span>
+                            <h3 class="showcase-slide-title">Wedding Grooming</h3>
+                            <p class="showcase-slide-desc">Bespoke luxury packages for groom preparation, matching styling details to wedding event requirements.</p>
+                        </div>
                     </div>
-                    <div class="showcase-img-card" id="showcase-img-6">
-                        <img src="assets/salon_interior.png" alt="Premium Styling Finish counter setup">
+                    <!-- Slide 6 -->
+                    <div class="showcase-slide">
+                        <div class="showcase-img-wrapper">
+                            <img src="assets/salon_interior.png" alt="Premium Styling Finish counter setup">
+                        </div>
+                        <div class="showcase-content">
+                            <span class="showcase-category">Craftsmanship 06</span>
+                            <h3 class="showcase-slide-title">Premium Styling Finish</h3>
+                            <p class="showcase-slide-desc">Elite hair setting, texturing, volume finish, and master stylist consultation before you walk out.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -181,422 +202,433 @@
         <section class="services-section reveal" id="services">
             <div class="ambient-glow glow-3"></div>
             <h2 class="section-title">Services</h2>
-            
             <div class="services-menu">
-                <!-- Tabs list -->
-                <div class="services-tabs" role="tablist">
-                    <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="hair-pane" id="tab-hair">Hair & Style</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="beard-pane" id="tab-beard">Beard & Shave</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="color-pane" id="tab-color">Colour & Highlights</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="skin-pane" id="tab-skin">Facials & Skin</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="spa-pane" id="tab-spa">Wellness & Spa</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="event-pane" id="tab-event">Events & Special</button>
+                <!-- Group 1: Hair & Style -->
+                <div class="services-category-group">
+                    <h3 class="category-group-title">Hair & Style</h3>
+                    <div class="services-pane-group">
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair Cut</h3>
+                                <p class="service-description">Custom precision haircut tailored to your head shape, including hair wash and professional styling.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹120</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Cut%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Haircut</h3>
+                                <p class="service-description">Traditional cuts, trimming, and executive level hairstyling finished with premium styling oils.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹120</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Haircut%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Fade Hairstyle</h3>
+                                <p class="service-description">Sleek drop fade, skin fade, or shadow fade custom-tailored by our master artisans.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹120</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Fade%20Hairstyle%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">High Fade</h3>
+                                <p class="service-description">Sharp high fade transitioning smoothly to the top, finished with razor line detailing.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹120</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20High%20Fade%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Buzz cut</h3>
+                                <p class="service-description">Clean, uniform buzz cut styling with detailed trimmer shaping around the temples.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹120</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Buzz%20cut%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Short Hairstyle</h3>
+                                <p class="service-description">Executive short crop, crew cut, or textured fringe styling tailored to facial structure.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹120</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Short%20Hairstyle%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hairstyling</h3>
+                                <p class="service-description">Premium styling blowouts using high-grade organic clays, pomades, and holding sprays.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹150</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hairstyling%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Blow dry</h3>
+                                <p class="service-description">Professional volume blow drying and styling service to hold shape all day.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹150</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Blow%20dry%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair straightening</h3>
+                                <p class="service-description">Long-lasting chemical hair straightening and texture smoothing therapy.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹1,000</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20straightening%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Children</h3>
+                                <p class="service-description">Gentle, patient kid-friendly haircuts for children under 12 years.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹100</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Children%20haircut." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Shampoo & conditioning</h3>
+                                <p class="service-description">Deep clarifying shampoo wash followed by dynamic moisturizing and scalp therapy.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹150</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Shampoo%20%26%20conditioning." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="see-more-btn" aria-expanded="false">See More Services</button>
                 </div>
 
-                <!-- Pane 1: Hair & Style -->
-                <div class="services-pane active" id="hair-pane" role="tabpanel" aria-labelledby="tab-hair">
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair Cut</h3>
-                            <p class="service-description">Custom precision haircut tailored to your head shape, including hair wash and professional styling.</p>
+                <!-- Group 2: Beard & Shave -->
+                <div class="services-category-group">
+                    <h3 class="category-group-title">Beard & Shave</h3>
+                    <div class="services-pane-group">
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Shaving</h3>
+                                <p class="service-description">Classic straight-razor shave with warm steam towels and protective post-shave balm.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹80</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Shaving%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹120</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Cut%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Beard Style</h3>
+                                <p class="service-description">Expert beard trimming and shaping to complement your facial structure, complete with beard oil.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹80</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Beard%20Style%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Haircut</h3>
-                            <p class="service-description">Traditional cuts, trimming, and executive level hairstyling finished with premium styling oils.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹120</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Haircut%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Fade Hairstyle</h3>
-                            <p class="service-description">Sleek drop fade, skin fade, or shadow fade custom-tailored by our master artisans.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹120</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Fade%20Hairstyle%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">High Fade</h3>
-                            <p class="service-description">Sharp high fade transitioning smoothly to the top, finished with razor line detailing.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹120</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20High%20Fade%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Beard Design</h3>
+                                <p class="service-description">Advanced luxury beard detailing, razor shaping, drop fade blends, and styling alignment.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹100</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Beard%20Design%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
                     </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Buzz cut</h3>
-                            <p class="service-description">Clean, uniform buzz cut styling with detailed trimmer shaping around the temples.</p>
+                    <button class="see-more-btn" aria-expanded="false">See More Services</button>
+                </div>
+
+                <!-- Group 3: Colour & Highlights -->
+                <div class="services-category-group">
+                    <h3 class="category-group-title">Colour & Highlights</h3>
+                    <div class="services-pane-group">
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair colouring</h3>
+                                <p class="service-description">Full head hair coloring using ammonia-free, long-lasting rich organic pigments.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹500</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20colouring%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹120</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Buzz%20cut%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair Colour</h3>
+                                <p class="service-description">Root touch-up and natural grey hair coverage blending seamlessly with your base.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹500</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Colour%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Short Hairstyle</h3>
-                            <p class="service-description">Executive short crop, crew cut, or textured fringe styling tailored to facial structure.</p>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair Collor</h3>
+                                <p class="service-description">Creative color overlays, gloss wraps, and pigment renewal therapy.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹500</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Collor%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹120</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Short%20Hairstyle%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair Colour Highlight Cap</h3>
+                                <p class="service-description">Classic highlight mapping using caps for high contrast, clean locks, and definition.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹600</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Highlight%20Cap%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hairstyling</h3>
-                            <p class="service-description">Premium styling blowouts using high-grade organic clays, pomades, and holding sprays.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹150</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hairstyling%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Blow dry</h3>
-                            <p class="service-description">Professional volume blow drying and styling service to hold shape all day.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹150</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Blow%20dry%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair straightening</h3>
-                            <p class="service-description">Long-lasting chemical hair straightening and texture smoothing therapy.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹1,000</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20straightening%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Children</h3>
-                            <p class="service-description">Gentle, patient kid-friendly haircuts for children under 12 years.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹100</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Children%20haircut." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Balayage</h3>
+                                <p class="service-description">Hand-painted premium highlights creating natural, sun-kissed dimension and transition gradients.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹1,200</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Balayage%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
                     </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Shampoo & conditioning</h3>
-                            <p class="service-description">Deep clarifying shampoo wash followed by dynamic moisturizing and scalp therapy.</p>
+                    <button class="see-more-btn" aria-expanded="false">See More Services</button>
+                </div>
+
+                <!-- Group 4: Facials & Skin -->
+                <div class="services-category-group">
+                    <h3 class="category-group-title">Facials & Skin</h3>
+                    <div class="services-pane-group">
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Facials</h3>
+                                <p class="service-description">Classic skin clearing face scrub and massage for instant rejuvenation.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹400</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Facial%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹150</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Shampoo%20%26%20conditioning." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Skin care</h3>
+                                <p class="service-description">Gentle exfoliating cleanse, steam opening, skin tone hydration, and hydration balm application.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹400</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Skin%20care%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Tanning</h3>
+                                <p class="service-description">De-tanning skin wrap, deep cleansing therapy, and cooling moisturizing finish.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹400</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Tanning%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Blackhead Remover Mask</h3>
+                                <p class="service-description">Purifying charcoal peel mask targeting blackheads and oil build-up on the nose and T-zone.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹250</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Blackhead%20Mask%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">VLCC Anti Tan Facial</h3>
+                                <p class="service-description">Specialized VLCC formulation designed to remove sunburn, clarify skin, and restore glow.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹500</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20VLCC%20Anti%20Tan%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">VLCC Gold Facial</h3>
+                                <p class="service-description">Luxury VLCC gold scrub and leaf gel massage to boost skin luster and brightness.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹600</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20VLCC%20Gold%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">VLCC Fruit Facial</h3>
+                                <p class="service-description">Hydrating massage and pack using rich natural fruit enzymes and nutrients.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹400</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20VLCC%20Fruit%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Jovees Gold Facial</h3>
+                                <p class="service-description">Elite skin-polishing gold dust therapy to enhance cell regeneration and glow.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹600</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Jovees%20Gold%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Shannaz Hussain Facial</h3>
+                                <p class="service-description">Premium signature herbal facial by Shahnaz Hussain for deep cleansing, texture enhancement, and tone.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹800</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Shahnaz%20Hussain%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Eyebrow beautification</h3>
+                                <p class="service-description">Mapping symmetry, shaping, and precision grooming for structured facial aesthetics.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹100</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Eyebrow%20beautification." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Eyebrow trimming</h3>
+                                <p class="service-description">Clean clipper trim and blade detailing to shape messy eyebrows.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹50</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20an%20Eyebrow%20trimming." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="see-more-btn" aria-expanded="false">See More Services</button>
+                </div>
+
+                <!-- Group 5: Wellness & Spa -->
+                <div class="services-category-group">
+                    <h3 class="category-group-title">Wellness & Spa</h3>
+                    <div class="services-pane-group">
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair Clinic</h3>
+                                <p class="service-description">Advanced consultation and clinical treatments targeting chronic hair fall, dandruff, and scalp health issues.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Consultation Available</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Clinic%20consultation." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Hair Spa</h3>
+                                <p class="service-description">Nourishing cream spa wrap with dynamic hot steam misting and deep relaxing hair massage.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹600</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Spa%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Spa services</h3>
+                                <p class="service-description">Restorative scalp therapy combined with cooling face packs and neck massages.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹600</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Spa%20services." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Massage</h3>
+                                <p class="service-description">Restorative deep-tissue shoulder, neck, and upper-back relaxation massage.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹800</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Massage%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Head Massage</h3>
+                                <p class="service-description">Traditional Ayurvedic head massage using warm herbal or nourishing cooling oils.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹200</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Head%20Massage%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Laser hair removal</h3>
+                                <p class="service-description">Long-lasting hair reduction therapy. Book for assessment and customized packages.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Consultation Available</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Laser%20Hair%20Removal%20consultation." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="see-more-btn" aria-expanded="false">See More Services</button>
+                </div>
+
+                <!-- Group 6: Events & Special -->
+                <div class="services-category-group">
+                    <h3 class="category-group-title">Events & Special</h3>
+                    <div class="services-pane-group">
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Wedding and event preparation</h3>
+                                <p class="service-description">Full sequence grooming package incorporating haircut, styling, skin prep, de-tanning, and facial clean-up.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹1,500</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Wedding%20and%20Event%20prep." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <div class="service-info">
+                                <h3 class="service-name">Marriage Day</h3>
+                                <p class="service-description">Elite personalized grooming package for the groom on their special wedding day, including final setting styles.</p>
+                            </div>
+                            <div class="service-price-book">
+                                <span class="service-price">Starting from ₹2,000</span>
+                                <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Marriage%20Day%20styling%20package." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
+                            </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Pane 2: Beard & Shave -->
-                <div class="services-pane" id="beard-pane" role="tabpanel" aria-labelledby="tab-beard">
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Shaving</h3>
-                            <p class="service-description">Classic straight-razor shave with warm steam towels and protective post-shave balm.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹80</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Shaving%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Beard Style</h3>
-                            <p class="service-description">Expert beard trimming and shaping to complement your facial structure, complete with beard oil.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹80</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Beard%20Style%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Beard Design</h3>
-                            <p class="service-description">Advanced luxury beard detailing, razor shaping, drop fade blends, and styling alignment.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹100</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Beard%20Design%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pane 3: Colour & Highlights -->
-                <div class="services-pane" id="color-pane" role="tabpanel" aria-labelledby="tab-color">
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair colouring</h3>
-                            <p class="service-description">Full head hair coloring using ammonia-free, long-lasting rich organic pigments.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹500</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20colouring%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair Colour</h3>
-                            <p class="service-description">Root touch-up and natural grey hair coverage blending seamlessly with your base.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹500</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Colour%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair Collor</h3>
-                            <p class="service-description">Creative color overlays, gloss wraps, and pigment renewal therapy.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹500</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Collor%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair Colour Highlight Cap</h3>
-                            <p class="service-description">Classic highlight mapping using caps for high contrast, clean locks, and definition.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹600</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Highlight%20Cap%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Balayage</h3>
-                            <p class="service-description">Hand-painted premium highlights creating natural, sun-kissed dimension and transition gradients.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹1,200</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Balayage%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pane 4: Facials & Skin -->
-                <div class="services-pane" id="skin-pane" role="tabpanel" aria-labelledby="tab-skin">
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Facials</h3>
-                            <p class="service-description">Classic skin clearing face scrub and massage for instant rejuvenation.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹400</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Facial%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Skin care</h3>
-                            <p class="service-description">Gentle exfoliating cleanse, steam opening, skin tone hydration, and hydration balm application.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹400</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Skin%20care%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Tanning</h3>
-                            <p class="service-description">De-tanning skin wrap, deep cleansing therapy, and cooling moisturizing finish.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹400</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Tanning%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Blackhead Remover Mask</h3>
-                            <p class="service-description">Purifying charcoal peel mask targeting blackheads and oil build-up on the nose and T-zone.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹250</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Blackhead%20Mask%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">VLCC Anti Tan Facial</h3>
-                            <p class="service-description">Specialized VLCC formulation designed to remove sunburn, clarify skin, and restore glow.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹500</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20VLCC%20Anti%20Tan%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">VLCC Gold Facial</h3>
-                            <p class="service-description">Luxury VLCC gold scrub and leaf gel massage to boost skin luster and brightness.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹600</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20VLCC%20Gold%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">VLCC Fruit Facial</h3>
-                            <p class="service-description">Hydrating massage and pack using rich natural fruit enzymes and nutrients.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹400</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20VLCC%20Fruit%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Jovees Gold Facial</h3>
-                            <p class="service-description">Elite skin-polishing gold dust therapy to enhance cell regeneration and glow.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹600</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Jovees%20Gold%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Shannaz Hussain Facial</h3>
-                            <p class="service-description">Premium signature herbal facial by Shahnaz Hussain for deep cleansing, texture enhancement, and tone.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹800</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Shahnaz%20Hussain%20Facial." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Eyebrow beautification</h3>
-                            <p class="service-description">Mapping symmetry, shaping, and precision grooming for structured facial aesthetics.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹100</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Eyebrow%20beautification." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Eyebrow trimming</h3>
-                            <p class="service-description">Clean clipper trim and blade detailing to shape messy eyebrows.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹50</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20an%20Eyebrow%20trimming." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pane 5: Wellness & Spa -->
-                <div class="services-pane" id="spa-pane" role="tabpanel" aria-labelledby="tab-spa">
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair Clinic</h3>
-                            <p class="service-description">Advanced consultation and clinical treatments targeting chronic hair fall, dandruff, and scalp health issues.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Consultation Available</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Clinic%20consultation." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Hair Spa</h3>
-                            <p class="service-description">Nourishing cream spa wrap with dynamic hot steam misting and deep relaxing hair massage.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹600</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Hair%20Spa%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Spa services</h3>
-                            <p class="service-description">Restorative scalp therapy combined with cooling face packs and neck massages.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹600</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Spa%20services." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Massage</h3>
-                            <p class="service-description">Restorative deep-tissue shoulder, neck, and upper-back relaxation massage.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹800</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Massage%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Head Massage</h3>
-                            <p class="service-description">Traditional Ayurvedic head massage using warm herbal or nourishing cooling oils.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹200</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Head%20Massage%20appointment." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Laser hair removal</h3>
-                            <p class="service-description">Long-lasting hair reduction therapy. Book for assessment and customized packages.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Consultation Available</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Laser%20Hair%20Removal%20consultation." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pane 6: Events & Special -->
-                <div class="services-pane" id="event-pane" role="tabpanel" aria-labelledby="tab-event">
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Wedding and event preparation</h3>
-                            <p class="service-description">Full sequence grooming package incorporating haircut, styling, skin prep, de-tanning, and facial clean-up.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹1,500</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20Wedding%20and%20Event%20prep." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="service-row">
-                        <div class="service-info">
-                            <h3 class="service-name">Marriage Day</h3>
-                            <p class="service-description">Elite personalized grooming package for the groom on their special wedding day, including final setting styles.</p>
-                        </div>
-                        <div class="service-price-book">
-                            <span class="service-price">Starting from ₹2,000</span>
-                            <a href="https://wa.me/918134044701?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Marriage%20Day%20styling%20package." class="service-book-link" target="_blank" rel="noopener noreferrer">Book Now</a>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </section>
 

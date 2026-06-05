@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initMobileMenu();
     initScrollReveal();
     initActiveNavHighlight();
-    initServicesTabs();
+    initSeeMoreServices();
     initScrollEffects();
     initSmoothScroll();
     initMagneticButtons();
@@ -125,31 +125,34 @@ function initActiveNavHighlight() {
 }
 
 /**
- * Services category tab switcher logic
+ * See More services toggle logic
  */
-function initServicesTabs() {
-    const tabButtons = document.querySelectorAll('.tab-btn');
-    const panes = document.querySelectorAll('.services-pane');
-
-    if (tabButtons.length === 0 || panes.length === 0) return;
-
-    tabButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            const targetId = button.getAttribute('aria-controls');
+function initSeeMoreServices() {
+    const seeMoreBtns = document.querySelectorAll('.see-more-btn');
+    
+    seeMoreBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Find the sibling services-pane-group
+            const paneGroup = btn.previousElementSibling;
+            if (!paneGroup || !paneGroup.classList.contains('services-pane-group')) return;
             
-            // Remove active states
-            tabButtons.forEach(btn => {
-                btn.classList.remove('active');
-                btn.setAttribute('aria-selected', 'false');
-            });
-            panes.forEach(pane => pane.classList.remove('active'));
-
-            // Set active states
-            button.classList.add('active');
-            button.setAttribute('aria-selected', 'true');
-            const targetPane = document.getElementById(targetId);
-            if (targetPane) {
-                targetPane.classList.add('active');
+            const isExpanded = paneGroup.classList.toggle('expanded');
+            btn.setAttribute('aria-expanded', String(isExpanded));
+            
+            if (isExpanded) {
+                btn.textContent = 'Show Less';
+            } else {
+                btn.textContent = 'See More Services';
+                
+                // Scroll back to the category title if the user collapses the list
+                const categoryGroup = btn.closest('.services-category-group');
+                if (categoryGroup) {
+                    const offset = 100; // Offset for sticky navbar
+                    const targetPos = categoryGroup.getBoundingClientRect().top + window.pageYOffset - offset;
+                    
+                    // Smoothly scroll to top of category group
+                    smoothScrollTo(targetPos, 600);
+                }
             }
         });
     });
@@ -163,15 +166,11 @@ function initScrollEffects() {
     const heroBg = document.querySelector('.hero-bg');
     const signatureSec = document.querySelector('.signature-section');
     const signatureBg = document.querySelector('.signature-bg-img');
-    const showcaseSec = document.querySelector('.showcase-scroll-wrapper');
-    const showcaseProgressBar = document.querySelector('.showcase-progress-bar');
-    const showcaseTextCards = document.querySelectorAll('.showcase-text-card');
-    const showcaseImgCards = document.querySelectorAll('.showcase-img-card');
     const reviewsSec = document.querySelector('.reviews-section');
     const reviewsParallaxImg = document.querySelector('.reviews-parallax-img');
     const floatingCta = document.querySelector('.floating-cta');
     
-    if (!heroBg && (!signatureSec || !signatureBg) && !showcaseSec && !reviewsSec && !floatingCta) return;
+    if (!heroBg && (!signatureSec || !signatureBg) && !reviewsSec && !floatingCta) return;
 
     let ticking = false;
 
@@ -201,66 +200,7 @@ function initScrollEffects() {
             }
         }
 
-        // 3. Showcase section scroll-driven stage transition
-        if (showcaseSec) {
-            const rect = showcaseSec.getBoundingClientRect();
-            
-            if (window.innerWidth > 1024) {
-                if (rect.top <= 0 && rect.bottom >= 0) {
-                    const pinHeight = rect.height - viewHeight;
-                    const currentScroll = -rect.top;
-                    const progress = Math.max(0, Math.min(1, currentScroll / pinHeight));
-                    
-                    // Update progress bar
-                    if (showcaseProgressBar) {
-                        showcaseProgressBar.style.height = `${progress * 100}%`;
-                    }
 
-                    // Calculate active stage index (0 to 5)
-                    let activeIndex = Math.floor(progress * 6);
-                    if (activeIndex > 5) activeIndex = 5;
-
-                    // Update active cards only when necessary
-                    showcaseTextCards.forEach((card, idx) => {
-                        if (idx === activeIndex) {
-                            card.classList.add('active');
-                        } else {
-                            card.classList.remove('active');
-                        }
-                    });
-
-                    showcaseImgCards.forEach((card, idx) => {
-                        if (idx === activeIndex) {
-                            card.classList.add('active');
-                        } else {
-                            card.classList.remove('active');
-                        }
-                    });
-                } else if (rect.top > 0) {
-                    // Before showcase section starts scrolling/pinning, reset to stage 1
-                    if (showcaseProgressBar) showcaseProgressBar.style.height = '0%';
-                    showcaseTextCards.forEach((card, idx) => {
-                        if (idx === 0) card.classList.add('active');
-                        else card.classList.remove('active');
-                    });
-                    showcaseImgCards.forEach((card, idx) => {
-                        if (idx === 0) card.classList.add('active');
-                        else card.classList.remove('active');
-                    });
-                } else if (rect.bottom < 0) {
-                    // After showcase section is scrolled past, keep stage 6 active
-                    if (showcaseProgressBar) showcaseProgressBar.style.height = '100%';
-                    showcaseTextCards.forEach((card, idx) => {
-                        if (idx === 5) card.classList.add('active');
-                        else card.classList.remove('active');
-                    });
-                    showcaseImgCards.forEach((card, idx) => {
-                        if (idx === 5) card.classList.add('active');
-                        else card.classList.remove('active');
-                    });
-                }
-            }
-        }
 
         // 4. Reviews section scroll-driven background parallax
         if (reviewsSec) {
